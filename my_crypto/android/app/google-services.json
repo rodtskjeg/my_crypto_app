@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "234680014323",
+    "project_id": "crypto-list-app-e8c7f",
+    "storage_bucket": "crypto-list-app-e8c7f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234680014323:android:32c4e203a6af0e540b6e86",
+        "android_client_info": {
+          "package_name": "com.example.my_crypto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvDOIg24uPAxakf5XNcxcgVz4u-IdXSOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
